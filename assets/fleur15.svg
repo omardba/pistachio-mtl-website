@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 170">
+<defs>
+<g id="leaf"><path d="M0 0Q-1-25 43-21Q29 6 0 0" fill="#879c59"/><path d="M0 0Q15-12 38-19" stroke="#ebdfae" fill="none"/></g>
+<g id="b"><g fill="#ffd9d5" stroke="#d48a89" stroke-width=".7"><path id="p" d="M0 0C-19-17-9-26 0-22C9-26 19-17 0 0"/><use href="#p" transform="rotate(72)"/><use href="#p" transform="rotate(144)"/><use href="#p" transform="rotate(216)"/><use href="#p" transform="rotate(288)"/></g><circle r="8" fill="#e79392"/><circle r="4" fill="#fce195"/></g></defs>
+<path d="M17 159Q22 40 201 14M51 80Q59 36 103 5M81 59Q125 63 159 44" fill="none" stroke="#bc9653" stroke-width="2"/>
+<use href="#leaf" transform="translate(30 111) rotate(-94)"/><use href="#leaf" transform="translate(22 131) rotate(-7)"/><use href="#leaf" transform="translate(106 41) rotate(-31)"/><use href="#leaf" transform="translate(137 29) rotate(39) scale(.8)"/><use href="#leaf" transform="translate(62 54) rotate(-80) scale(.8)"/>
+<use href="#b" transform="translate(51 85) rotate(12) scale(1.16)"/><use href="#b" transform="translate(90 48) rotate(-10) scale(.78)"/><use href="#b" transform="translate(137 52) scale(.48)"/><use href="#b" transform="translate(174 20) scale(.45)"/>
+</svg>
