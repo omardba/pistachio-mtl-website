@@ -263,7 +263,23 @@ footer{background:var(--ink);color:#fff;position:relative;overflow:hidden}
 @media(max-width:600px){.ft-g{grid-template-columns:1fr;gap:2.5rem}}
 </style>
 <link href="assets/logo.png" rel="icon"/><link href="updates.css?v=20" rel="stylesheet"/><link href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet" media="print" onload="this.media='all'"/><link href="premium.css?v=6" rel="stylesheet"/>
-<link href="editorial.css?v=7" rel="stylesheet"/><link rel="stylesheet" href="refined.css?v=9"/><link rel="stylesheet" href="botanical.css?v=12"/><link rel="stylesheet" href="atelier.css?v=20"/><link rel="stylesheet" href="table.css?v=13"/><link rel="stylesheet" href="maison.css?v=19"></head>
+<link href="editorial.css?v=7" rel="stylesheet"/><link rel="stylesheet" href="refined.css?v=9"/><link rel="stylesheet" href="botanical.css?v=12"/><link rel="stylesheet" href="atelier.css?v=20"/><link rel="stylesheet" href="table.css?v=13"/><link rel="stylesheet" href="maison.css?v=19"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@500&amp;display=swap" media="print" onload="this.media='all'"/>
+<style>
+.hero-arabic-welcome {
+  margin: .85rem 0 0;
+  color: #eeb8bf;
+  font-family: "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", Tahoma, serif;
+  font-size: clamp(1.5rem, 2.15vw, 2.05rem);
+  font-weight: 500;
+  line-height: 1.45;
+  text-align: left;
+  letter-spacing: normal;
+}
+@media (max-width: 760px) {
+  .hero-arabic-welcome { margin-top: .7rem; font-size: 1.6rem; }
+}
+</style>
+</head>
 <body>
 <!-- NAV -->
 <nav class="nav" id="nav">
@@ -308,6 +324,7 @@ footer{background:var(--ink);color:#fff;position:relative;overflow:hidden}
 <button class="hloc" onclick="visitShop(1)">Mackay</button>
 <button class="hloc" onclick="visitShop(2)">Saint-Laurent</button>
 </div>
+<p class="hero-arabic-welcome" lang="ar" dir="rtl">يا أهلا وسهلا فيكن</p>
 </div>
 </div>
 
